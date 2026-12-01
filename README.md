@@ -22,4 +22,4 @@ Currently, I am focused on developing personal projects, applying my expertise i
 
 My portfolio [obedvs.dev](https://obedvs.dev)
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/swobedvega)
+Connect with me on [LinkedIn](https://www.linkedin.com/in/obedvs)
